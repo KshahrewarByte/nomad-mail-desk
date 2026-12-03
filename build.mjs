@@ -18,6 +18,7 @@ const srcs = f => (Array.isArray(f.source) ? f.source : [f.source]).filter(Boole
 const host = u => { try { return new URL(u).host.replace(/^www\./, ''); } catch { return u; } };
 const outbound = p => p.affiliate_url || p.url;
 const outRel = p => p.affiliate_url ? 'sponsored nofollow noopener' : 'noopener';
+const logoHtml = (() => { const parts = site.name.split(' '); const last = parts.pop(); return `<a class="logo" href="${U('/')}">${esc(parts.join(' '))} <span>${esc(last)}</span></a>`; })();
 
 const FACT_ROWS = [
   ['starting_price', 'Starting price'],
@@ -75,7 +76,7 @@ ${[...schema, ...crumbSchema].map(jsonld).join('\n')}
 <body>
 <a class="skip" href="#main">Skip to content</a>
 <header class="site"><div class="wrap">
-<a class="logo" href="${U('/')}">The Mail <span>Ledger</span></a>
+${logoHtml}
 <nav class="main" aria-label="Main">
 <a href="${U('/')}"${pth === '/' ? ' aria-current="page"' : ''}>Compare</a>
 <a href="${U('/providers/')}"${pth === '/providers/' ? ' aria-current="page"' : ''}>Providers</a>
@@ -269,7 +270,7 @@ ${site.affiliate_active ? '<p>Some links on this site are <strong>affiliate link
 <li>Some provider pages blocked our automated fetcher; for those we say so on the provider page.</li>
 </ul>
 <h2>Corrections</h2>
-<p>${site.contact_email ? 'Spotted something out of date? Email <a href="mailto:' + esc(site.contact_email) + '">' + esc(site.contact_email) + '</a> with the page URL and a source.' : 'A public contact address will be added here before launch.'}</p>
+<p>${site.contact_email ? 'Spotted something out of date? Email <a href="mailto:' + esc(site.contact_email) + '">' + esc(site.contact_email) + '</a> with the page URL and a source.' : 'A public contact address is coming soon.'}</p>
 <h2>How we make money</h2>
 <p>See the <a href="${U('/affiliate-disclosure/')}">affiliate disclosure</a>.</p>
 <p class="meta">Data last checked ${esc(site.checked_date)}.</p></article>`;

@@ -1,14 +1,15 @@
 {
-  "name": "The Mail Ledger",
-  "name_note": "WORKING TITLE — change before launch; also check the name/domain is free.",
+  "name": "Nomad Mail Desk",
+  "name_note": "Site name approved by Icarus on 2026-12-03.",
   "tagline": "Fact-checked comparisons of virtual mailbox and mail forwarding services",
-  "base_url": "https://example.com",
-  "base_url_note": "PLACEHOLDER. Set to the real domain (no trailing slash) once Icarus picks one; canonical tags, sitemap.xml and robots.txt all use it.",
-  "base_path": "",
+  "base_url": "https://kshahrewarbyte.github.io",
+  "base_url_note": "GitHub Pages user site. Project pages live under base_path. No trailing slash.",
+  "base_path": "/nomad-mail-desk",
   "locale": "en-US",
   "checked_date": "2026-12-02",
   "affiliate_active": false,
   "affiliate_active_note": "Flip to true only after at least one affiliate program is actually joined and a link is placed in data/providers.json (affiliate_url). Controls the wording of the footer note and disclosure page.",
   "contact_email": "",
-  "contact_email_note": "Optional. Leave empty until Icarus provides a public address; the About page hides the contact line when empty."
+  "contact_email_note": "Optional. Leave empty until Icarus provides a public address; the About page hides the contact line when empty.",
+  "base_path_note": "Required for this GitHub Pages project site. Leave empty if the site later moves to a custom domain at the domain root."
 }
