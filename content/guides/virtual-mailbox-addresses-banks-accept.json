@@ -1,0 +1,13 @@
+{
+  "slug": "virtual-mailbox-addresses-banks-accept",
+  "title": "Do banks accept virtual mailbox addresses? What's verified (2026)",
+  "h1": "Do banks accept virtual mailbox addresses?",
+  "description": "What USPS, the federal bank ID rule and providers' own pages actually say about using a virtual mailbox (CMRA) address with a bank, and what to ask before you pay.",
+  "lede": "Short answer: no provider page we read promises that a bank will accept its address, and the federal rule leaves the decision to each bank. Here is what we could verify, what we could not, and a checklist.",
+  "published": "2026-12-02",
+  "updated": "2026-12-02",
+  "faq": [
+    {"q": "Does a virtual mailbox address work as a home address for a bank account?", "a": "The federal customer-identification rule asks banks for a residential or business street address for an individual (a physical location for a business). The text of that rule does not mention mailbox services, so acceptance depends on each bank's own policy. Ask the bank before you pay for a mailbox."},
+    {"q": "What is a CMRA?", "a": "USPS defines a commercial mail receiving agency (CMRA) as a business that accepts delivery of U.S. Mail on behalf of another person or entity as a business service. Virtual mailbox and mail forwarding companies that receive mail for customers generally operate this way and require customers to complete USPS Form 1583."}
+  ]
+}

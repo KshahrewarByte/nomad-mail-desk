@@ -1,0 +1,1041 @@
+{
+  "checked": "2026-12-02",
+  "providers": [
+    {
+      "slug": "traveling-mailbox",
+      "name": "Traveling Mailbox",
+      "url": "https://travelingmailbox.com/",
+      "affiliate_url": "",
+      "tagline": "Flat-rate digital mailbox plans with scans included and no per-scan charge.",
+      "best_for": [
+        "Travelers",
+        "Expats",
+        "Anyone who wants predictable scan allowances"
+      ],
+      "affiliate_program": {
+        "joined": false,
+        "terms": "10% standard monthly commission for as long as the referred subscription is active; $25 joining bonus",
+        "source": "https://travelingmailbox.com/affiliates",
+        "checked": "2026-12-02"
+      },
+      "plans": {
+        "source": "https://travelingmailbox.com/pricing",
+        "checked": "2026-12-02",
+        "list": [
+          {
+            "name": "Basic",
+            "price": "$15/mo",
+            "includes": "40 incoming envelopes, 35 page scans, 3 recipients per month"
+          },
+          {
+            "name": "Extended",
+            "price": "$25/mo",
+            "includes": "100 incoming envelopes, 80 page scans, 5 recipients per month"
+          },
+          {
+            "name": "Small Business",
+            "price": "$55/mo",
+            "includes": "200 incoming envelopes, 180 page scans, 10 recipients per month"
+          }
+        ]
+      },
+      "facts": {
+        "starting_price": {
+          "short": "$15/mo",
+          "detail": "Basic $15/mo, Extended $25/mo, Small Business $55/mo. An annual plan gets 2 months free; month-to-month is available.",
+          "source": "https://travelingmailbox.com/pricing",
+          "checked": "2026-12-02"
+        },
+        "scan_fees": {
+          "short": "Included; overage $0.25/envelope, $0.50/page",
+          "detail": "Every received envelope is scanned and does not count against page scans. Over your allotment: $0.25 per extra envelope and $0.50 per extra page scan. The page says unused scans roll over.",
+          "source": "https://travelingmailbox.com/pricing",
+          "checked": "2026-12-02"
+        },
+        "forwarding_fees": {
+          "short": "Postage + $2 per shipment",
+          "detail": "$2 per shipment, not per piece; consolidation at no extra charge; USPS, FedEx and UPS; forwards anywhere in the world.",
+          "source": "https://travelingmailbox.com/pricing",
+          "checked": "2026-12-02"
+        },
+        "check_deposit": {
+          "short": "$4.95 per check + postage",
+          "detail": "The check is endorsed 'For Deposit Only' and mailed to your bank.",
+          "source": "https://travelingmailbox.com/pricing",
+          "checked": "2026-12-02"
+        },
+        "cmra_form_1583": {
+          "short": "Unknown",
+          "detail": "Not stated on the page(s) we checked: USPS Form 1583 or CMRA status",
+          "source": "https://travelingmailbox.com/pricing",
+          "checked": "2026-12-02",
+          "unknown": true
+        },
+        "bank_notes": {
+          "short": "Unknown",
+          "detail": "Not stated on the page(s) we checked: whether the address is accepted by banks",
+          "source": "https://travelingmailbox.com/pricing",
+          "checked": "2026-12-02",
+          "unknown": true
+        },
+        "domicile": {
+          "short": "Not advertised",
+          "detail": "The FAQ says you do not need to live in a particular state to use the service, and that most people use its Sanford, NC home-base location. No domicile or residency service is described on the pricing page.",
+          "source": "https://travelingmailbox.com/pricing",
+          "checked": "2026-12-02"
+        },
+        "locations": {
+          "short": "Several; home base Sanford, NC",
+          "detail": "FAQ: 'We provide multiple locations to choose from but most people use our home base location in Sanford, NC.' Number of locations not stated.",
+          "source": "https://travelingmailbox.com/pricing",
+          "checked": "2026-12-02"
+        },
+        "terms": {
+          "short": "Month-to-month, no contract",
+          "detail": "FAQ: no contracts; month-to-month or annual with 2 months free; 10% monthly discount for active-duty military and veterans.",
+          "source": "https://travelingmailbox.com/pricing",
+          "checked": "2026-12-02"
+        }
+      },
+      "other_notes": [
+        {
+          "text": "Mail shredding is free. Junk mail you mark as junk does not count toward plan limits.",
+          "source": "https://travelingmailbox.com/pricing"
+        },
+        {
+          "text": "Envelopes are held free for 30 days, then shredded unless you request a hold ($1 per envelope per month). Packages: first 30 days free, then $0.10 per lb per day.",
+          "source": "https://travelingmailbox.com/pricing"
+        }
+      ],
+      "check_before_signup": [
+        "Confirm CMRA/Form 1583 steps and which mailbox location you will be assigned; the pages we checked do not describe them.",
+        "Ask the bank you plan to use whether it accepts a mailbox address (see our bank guide)."
+      ]
+    },
+    {
+      "slug": "anytime-mailbox",
+      "name": "Anytime Mailbox",
+      "url": "https://www.anytimemailbox.com/",
+      "affiliate_url": "",
+      "tagline": "A large network of local mail-center locations; price and fees depend on the address you pick.",
+      "best_for": [
+        "People who want a specific city or state address",
+        "Budget-minded users willing to compare locations"
+      ],
+      "affiliate_program": {
+        "joined": false,
+        "terms": "US$20 per renter sourced",
+        "source": "https://www.anytimemailbox.com/affiliate-program",
+        "checked": "2026-12-02"
+      },
+      "plans": {
+        "source": "https://www.anytimemailbox.com/lp/virtual-mailbox-2",
+        "checked": "2026-12-02",
+        "list": [
+          {
+            "name": "Generic virtual mailbox plan (starting offer)",
+            "price": "from $9.99/mo",
+            "includes": "30 incoming mail items and 5 open-and-scan pages per month; 1 recipient (extra person $10)"
+          }
+        ]
+      },
+      "facts": {
+        "starting_price": {
+          "short": "$4.99–$9.99/mo (varies by address)",
+          "detail": "Anytime Mailbox says its cheapest plans are $4.99, the average is $9.99 per month, and some vanity addresses cost up to $50. Its landing page says plans start at $9.99. Exact plan and price depend on the location you choose.",
+          "source": "https://www.anytimemailbox.com/",
+          "checked": "2026-12-02"
+        },
+        "scan_fees": {
+          "short": "5 pages/mo included; $0.50/extra page (generic plan)",
+          "detail": "Generic plan: Open & Scan includes 5 pages per month, $0.50 per additional page. Incoming Mail is listed as 'Includes 30 per month | $0.35 per additional page' (wording as published). Other locations set their own allowances and fees.",
+          "source": "https://www.anytimemailbox.com/lp/virtual-mailbox-2",
+          "checked": "2026-12-02"
+        },
+        "forwarding_fees": {
+          "short": "$5.00 per shipping bundle (generic plan)",
+          "detail": "Listed as 'Each shipping bundle $5.00' on the generic plan page; a sample location page also lists mail forwarding at $5.00 each. Shipping/postage cost is not itemised on those pages.",
+          "source": [
+            "https://www.anytimemailbox.com/lp/virtual-mailbox-2",
+            "https://lp.anytimemailbox.com/locations/united-states/delaware/newark/27665-newark-prestbury-sq"
+          ],
+          "checked": "2026-12-02"
+        },
+        "check_deposit": {
+          "short": "Available; fee not stated",
+          "detail": "Check deposit is listed as a feature; a sample location page lists it as 'Available'. No fee is stated on the pages we checked.",
+          "source": [
+            "https://www.anytimemailbox.com/virtual-mailbox",
+            "https://lp.anytimemailbox.com/locations/united-states/delaware/newark/27665-newark-prestbury-sq"
+          ],
+          "checked": "2026-12-02"
+        },
+        "cmra_form_1583": {
+          "short": "Form 1583 support listed",
+          "detail": "A sample location page lists 'USPS Form 1583 support', and the site links a USPS Form 1583 page. Its FAQ advises confirming that a provider offers a real street address and 'complies with USPS CMRA regulations'.",
+          "source": [
+            "https://www.anytimemailbox.com/virtual-mailbox",
+            "https://lp.anytimemailbox.com/locations/united-states/delaware/newark/27665-newark-prestbury-sq"
+          ],
+          "checked": "2026-12-02"
+        },
+        "bank_notes": {
+          "short": "Says works for bank mail; business-account caveat",
+          "detail": "Site FAQ: you get a real street address (not a PO Box), 'so it works for legal, government, and financial mail.' On business bank accounts it says 'banks may require a commercial address — check your provider's compliance.' No bank-by-bank acceptance information.",
+          "source": "https://www.anytimemailbox.com/virtual-mailbox",
+          "checked": "2026-12-02"
+        },
+        "domicile": {
+          "short": "Not advertised; 3 South Dakota locations listed",
+          "detail": "The locations directory lists 3 South Dakota locations (Texas 287, Florida 243). No domicile or residency service is described on the pages we checked, and whether any location qualifies as a South Dakota 'personal mailbox' is not stated.",
+          "source": "https://www.anytimemailbox.com/pricing",
+          "checked": "2026-12-02"
+        },
+        "locations": {
+          "short": "2,500+ (US and international)",
+          "detail": "Locations directory: 'Choose from 2500+ locations'. US state counts include California 396, Texas 287, Florida 243, New York 99, Georgia 98.",
+          "source": "https://www.anytimemailbox.com/pricing",
+          "checked": "2026-12-02"
+        },
+        "terms": {
+          "short": "30-day money-back guarantee; cancel anytime",
+          "detail": "Landing page: '30-Day Money Back Guarantee. Cancel Anytime'.",
+          "source": "https://www.anytimemailbox.com/lp/virtual-mailbox-2",
+          "checked": "2026-12-02"
+        }
+      },
+      "other_notes": [
+        {
+          "text": "Local pickup is available at all locations; some charge a $2 fee per pickup. Additional recipients are $10 each on the generic plan.",
+          "source": "https://www.anytimemailbox.com/lp/virtual-mailbox-2"
+        }
+      ],
+      "check_before_signup": [
+        "Open the exact location you would rent: allowances, scan fees, forwarding fee and pickup fee differ by location.",
+        "Anytime Mailbox itself says to confirm CMRA compliance and to check with banks for business accounts."
+      ]
+    },
+    {
+      "slug": "ipostal1",
+      "name": "iPostal1",
+      "url": "https://ipostal1.com/",
+      "affiliate_url": "",
+      "tagline": "Very large address network with personal, business and phone-and-fax plan tiers.",
+      "best_for": [
+        "People who want many city choices",
+        "Expats using discounted international-forwarding locations"
+      ],
+      "affiliate_program": {
+        "joined": false,
+        "terms": "10% of mailbox rental fees for up to 10 months, paid quarterly by check with a $50 minimum (from search snippet; terms page returned 403 to our fetch)",
+        "source": "https://ipostal1.com/affiliate_terms.php",
+        "checked": "2026-12-02"
+      },
+      "plans": {
+        "source": "https://ipostal1.com/",
+        "checked": "2026-12-02",
+        "list": [
+          {
+            "name": "Virtual Mailing Address",
+            "price": "from $9.99/mo",
+            "includes": "Real street address; view and manage mail and packages online (personal use)"
+          },
+          {
+            "name": "Virtual Business Address",
+            "price": "from $14.99/mo",
+            "includes": "Everything in Virtual Mailing Address plus mail in a business name and business registration use"
+          },
+          {
+            "name": "Virtual Office",
+            "price": "from $39.99/mo",
+            "includes": "Business Address features plus local or toll-free phone and fax"
+          }
+        ]
+      },
+      "facts": {
+        "starting_price": {
+          "short": "$9.99/mo",
+          "detail": "Virtual Mailing Address from $9.99/mo; Virtual Business Address from $14.99/mo; Virtual Office from $39.99/mo. The page footnote says plan pricing varies by 'Standard', 'Select', 'Premium' or 'Prestige' mailbox location.",
+          "source": "https://ipostal1.com/",
+          "checked": "2026-12-02"
+        },
+        "scan_fees": {
+          "short": "Unknown",
+          "detail": "Not stated on the page(s) we checked: per-scan or per-page fees (the page says you can request a scan of mail content; fees are not listed)",
+          "source": "https://ipostal1.com/",
+          "checked": "2026-12-02",
+          "unknown": true
+        },
+        "forwarding_fees": {
+          "short": "Unknown",
+          "detail": "Not stated on the page(s) we checked: forwarding fee schedule (the page says real-time shipping prices are shown at request time)",
+          "source": "https://ipostal1.com/",
+          "checked": "2026-12-02",
+          "unknown": true
+        },
+        "check_deposit": {
+          "short": "By mail where offered; fee not stated",
+          "detail": "'If your bank accepts deposits by mail, we can do it for you ... Not available at all locations.' No fee stated.",
+          "source": "https://ipostal1.com/",
+          "checked": "2026-12-02"
+        },
+        "cmra_form_1583": {
+          "short": "Yes: Form 1583, notarized",
+          "detail": "For U.S. locations the USPS requires Form 1583 to be completed, notarized and filed with two forms of ID; the page says your mail center may allow you to sign in its presence for a small fee.",
+          "source": "https://ipostal1.com/",
+          "checked": "2026-12-02"
+        },
+        "bank_notes": {
+          "short": "Unknown",
+          "detail": "Not stated on the page(s) we checked: whether the address is accepted by banks",
+          "source": "https://ipostal1.com/",
+          "checked": "2026-12-02",
+          "unknown": true
+        },
+        "domicile": {
+          "short": "Unknown",
+          "detail": "Not stated on the page(s) we checked: domicile or residency services",
+          "source": "https://ipostal1.com/",
+          "checked": "2026-12-02",
+          "unknown": true
+        },
+        "locations": {
+          "short": "4,250+ (US and international)",
+          "detail": "Homepage: 'Choose a location from over 4,250 real physical street addresses.'",
+          "source": "https://ipostal1.com/",
+          "checked": "2026-12-02"
+        },
+        "terms": {
+          "short": "Unknown",
+          "detail": "Not stated on the page(s) we checked: cancellation and refund terms",
+          "source": "https://ipostal1.com/",
+          "checked": "2026-12-02",
+          "unknown": true
+        }
+      },
+      "other_notes": [
+        {
+          "text": "Registered agent service is an add-on at $99/year in the states listed on the page (not all states).",
+          "source": "https://ipostal1.com/"
+        },
+        {
+          "text": "The page says you can save up to 80% on international shipping from the U.S. using its 'Discounted International Forwarding' locations.",
+          "source": "https://ipostal1.com/"
+        }
+      ],
+      "check_before_signup": [
+        "Look up scan, forwarding and storage fees for your specific location before paying; the generic pages do not list them.",
+        "If you need the address for a bank, ask the bank first. A Reddit user in r/expats reported an iPostal1 address being declined by one bank (anecdote, see our bank guide)."
+      ]
+    },
+    {
+      "slug": "us-global-mail",
+      "name": "US Global Mail",
+      "url": "https://www.usglobalmail.com/",
+      "affiliate_url": "",
+      "tagline": "Company-operated mail handling with AI summaries, free check-deposit handling and a 30-day money-back guarantee.",
+      "best_for": [
+        "Expats and nomads who want a single provider-run hub",
+        "People who deposit checks often"
+      ],
+      "affiliate_program": {
+        "joined": false,
+        "terms": "$50 per individual or $100 per business referral, or a 20% revenue split for six months (from search snippet); paid ads and cash-back incentives are not allowed per the program page",
+        "source": "https://www.usglobalmail.com/affiliate",
+        "checked": "2026-12-02"
+      },
+      "plans": {
+        "source": "https://www.usglobalmail.com/pricing",
+        "checked": "2026-12-02",
+        "list": [
+          {
+            "name": "Occasional",
+            "price": "$21–$25/mo*",
+            "includes": "Exterior envelope scans; 1 user, 5 recipients; mail scans $2 per mail"
+          },
+          {
+            "name": "Scale",
+            "price": "$49–$65/mo*",
+            "includes": "Mail opened and scanned (360/year); 10 recipients; AI summaries"
+          },
+          {
+            "name": "Teams",
+            "price": "$99–$129/mo*",
+            "includes": "1,200 scans/year; 25 recipients; rules, API and webhooks"
+          },
+          {
+            "name": "Enterprise",
+            "price": "Custom",
+            "includes": "Custom volumes; SOC 2 / HIPAA features per page"
+          }
+        ],
+        "footnote": "*The pricing page shows two figures per plan under a Month/Annual toggle and says price varies by address. The captured page text does not make clear which figure belongs to which billing term, so we show the range."
+      },
+      "facts": {
+        "starting_price": {
+          "short": "$21–$25/mo (Occasional)",
+          "detail": "Occasional plan shown as $21*/month and $25*/month under a Month/Annual toggle; '*varies by address'. Scale $49–$65; Teams $99–$129.",
+          "source": "https://www.usglobalmail.com/pricing",
+          "checked": "2026-12-02"
+        },
+        "scan_fees": {
+          "short": "Exterior scans free; Occasional $2 per mail",
+          "detail": "Occasional: 'Mail scans: $2 per mail'. Scale/Teams include open-and-scan allowances (360 and 1,200 per year). The FAQ says each additional open-and-scan beyond plan is $3. Exterior envelope scans are free and unlimited on every plan.",
+          "source": "https://www.usglobalmail.com/pricing",
+          "checked": "2026-12-02"
+        },
+        "forwarding_fees": {
+          "short": "Unknown",
+          "detail": "Not stated on the page(s) we checked: per-shipment forwarding fees (the page points to a separate shipping calculator)",
+          "source": "https://www.usglobalmail.com/pricing",
+          "checked": "2026-12-02",
+          "unknown": true
+        },
+        "check_deposit": {
+          "short": "Free handling",
+          "detail": "FAQ: no additional handling fees for check deposit; you can upload the scanned check image to your bank, or deposit by mail and cover standard shipping and any repacking fees.",
+          "source": "https://www.usglobalmail.com/pricing",
+          "checked": "2026-12-02"
+        },
+        "cmra_form_1583": {
+          "short": "Form 1583 page linked",
+          "detail": "The site footer links a 'USPS Form 1583' page. The pricing page does not describe the steps.",
+          "source": "https://www.usglobalmail.com/pricing",
+          "checked": "2026-12-02"
+        },
+        "bank_notes": {
+          "short": "Unknown",
+          "detail": "Not stated on the page(s) we checked: whether the address is accepted by banks",
+          "source": "https://www.usglobalmail.com/pricing",
+          "checked": "2026-12-02",
+          "unknown": true
+        },
+        "domicile": {
+          "short": "Unknown",
+          "detail": "Not stated on the page(s) we checked: domicile or residency services",
+          "source": "https://www.usglobalmail.com/pricing",
+          "checked": "2026-12-02",
+          "unknown": true
+        },
+        "locations": {
+          "short": "Unknown",
+          "detail": "Not stated on the page(s) we checked: number and list of addresses (the page says price varies by address; footer address listed in Houston, TX)",
+          "source": "https://www.usglobalmail.com/pricing",
+          "checked": "2026-12-02",
+          "unknown": true
+        },
+        "terms": {
+          "short": "No long-term contracts; 30-day money-back",
+          "detail": "FAQ: no long-term contracts on any plan; monthly plans cancel immediately; every plan includes a 30-day money-back guarantee.",
+          "source": "https://www.usglobalmail.com/pricing",
+          "checked": "2026-12-02"
+        }
+      },
+      "other_notes": [
+        {
+          "text": "Add-ons: $25 per extra user, $5 per extra recipient, storage $0.05 per mail per day after free days ($0.10/lb/day for packages).",
+          "source": "https://www.usglobalmail.com/pricing"
+        },
+        {
+          "text": "Free physical mail storage: 30 days on Occasional and Scale, 60 days on Teams; digital scans stored 180 days on Occasional/Scale and unlimited on Teams.",
+          "source": "https://www.usglobalmail.com/pricing"
+        }
+      ],
+      "check_before_signup": [
+        "Pick the exact address first; the page says monthly price varies by address.",
+        "Forwarding rates are not on the pricing page; check the shipping calculator."
+      ]
+    },
+    {
+      "slug": "earth-class-mail",
+      "name": "Earth Class Mail (now Virtual Mail)",
+      "url": "https://virtualmail.com/",
+      "affiliate_url": "",
+      "tagline": "Business-oriented mailboxes with itemised fees; the old earthclassmail.com site now redirects to virtualmail.com.",
+      "best_for": [
+        "Small businesses with multiple recipients",
+        "People who want published itemised fees"
+      ],
+      "affiliate_program": {
+        "joined": false,
+        "terms": "Not researched this session",
+        "source": "",
+        "checked": "2026-12-02"
+      },
+      "plans": {
+        "source": "https://virtualmail.com/pricing",
+        "checked": "2026-12-02",
+        "list": [
+          {
+            "name": "Starter",
+            "price": "$39/mo",
+            "includes": "2 recipients; 5 pieces of mail per month (received, opened and scanned)"
+          },
+          {
+            "name": "Essentials",
+            "price": "$59/mo",
+            "includes": "5 recipients; 25 pieces per month"
+          },
+          {
+            "name": "Premium",
+            "price": "$119/mo",
+            "includes": "15 recipients; 50 pieces per month"
+          },
+          {
+            "name": "Startup",
+            "price": "$179/mo",
+            "includes": "25 recipients; 80 pieces per month"
+          },
+          {
+            "name": "Business",
+            "price": "$299/mo",
+            "includes": "50 recipients; 150 pieces per month"
+          }
+        ]
+      },
+      "facts": {
+        "starting_price": {
+          "short": "$39/mo",
+          "detail": "Starter $39, Essentials $59, Premium $119, Startup $179, Business $299 per month; plans auto-renew monthly.",
+          "source": "https://virtualmail.com/pricing",
+          "checked": "2026-12-02"
+        },
+        "scan_fees": {
+          "short": "Included to plan limit; $3/item over; scans free up to 20 pages",
+          "detail": "Each plan includes a monthly count of pieces received, opened and scanned. Over the limit: $3 per item received. Scanning is free for documents of 20 pages or less; $0.15 per page beyond that.",
+          "source": "https://virtualmail.com/pricing",
+          "checked": "2026-12-02"
+        },
+        "forwarding_fees": {
+          "short": "Domestic from $1.25 + postage; international $5 + postage",
+          "detail": "Domestic $1.25 per shipment plus postage and $1 per item; international $5 per shipment plus postage and $1 per item; expedited $10 per shipment plus postage.",
+          "source": "https://virtualmail.com/pricing",
+          "checked": "2026-12-02"
+        },
+        "check_deposit": {
+          "short": "$10/check, or $39/mo with 5 checks",
+          "detail": "$10 per check without a subscription; or a $39/month subscription with 5 checks included and $2 per additional check. Expedited: $20 per check.",
+          "source": "https://virtualmail.com/pricing",
+          "checked": "2026-12-02"
+        },
+        "cmra_form_1583": {
+          "short": "Yes: Form 1583 for every recipient",
+          "detail": "FAQ: 'The U.S. Postal Service requires a valid Form 1583 on file for every person who receives mail at a virtual address'; the site provides a free self-serve online way to complete it.",
+          "source": "https://virtualmail.com/",
+          "checked": "2026-12-02"
+        },
+        "bank_notes": {
+          "short": "Unknown",
+          "detail": "Not stated on the page(s) we checked: whether the address is accepted by banks (the FAQ says the address can be used for LLC/business registration in most states)",
+          "source": "https://virtualmail.com/",
+          "checked": "2026-12-02",
+          "unknown": true
+        },
+        "domicile": {
+          "short": "Unknown",
+          "detail": "Not stated on the page(s) we checked: domicile or residency services",
+          "source": "https://virtualmail.com/pricing",
+          "checked": "2026-12-02",
+          "unknown": true
+        },
+        "locations": {
+          "short": "52 street addresses in 43 states + DC",
+          "detail": "Homepage: 'Choose from 52 real street addresses across 43 states'; elsewhere 'locations to choose from in 43 states and Washington, D.C.'",
+          "source": "https://virtualmail.com/",
+          "checked": "2026-12-02"
+        },
+        "terms": {
+          "short": "30-day money-back on the monthly fee; cancel anytime",
+          "detail": "Monthly subscription fee refundable within 30 days, but usage fees (storage, shipping, check deposit) still apply.",
+          "source": "https://virtualmail.com/",
+          "checked": "2026-12-02"
+        }
+      },
+      "other_notes": [
+        {
+          "text": "No physical pickup: the FAQ says you cannot pick up mail or packages at Virtual Mail addresses.",
+          "source": "https://virtualmail.com/"
+        },
+        {
+          "text": "Site states the service is built on Earth Class Mail, now part of LegalZoom.",
+          "source": "https://virtualmail.com/"
+        }
+      ],
+      "check_before_signup": [
+        "Plans start at $39/mo, so this is a business-tier option rather than a budget one.",
+        "Because pickup is not possible, check that your use case does not need an in-person pickup."
+      ]
+    },
+    {
+      "slug": "postscan-mail",
+      "name": "PostScan Mail",
+      "url": "https://postscanmail.com/",
+      "affiliate_url": "",
+      "tagline": "Network of 1,000+ locations with itemised fees and a candid note about financial-institution use.",
+      "best_for": [
+        "Personal and LLC mail at low monthly prices",
+        "People who want itemised fee tables"
+      ],
+      "affiliate_program": {
+        "joined": false,
+        "terms": "Not researched this session",
+        "source": "",
+        "checked": "2026-12-02"
+      },
+      "plans": {
+        "source": "https://postscanmail.com/pricing",
+        "checked": "2026-12-02",
+        "list": [
+          {
+            "name": "Starter",
+            "price": "as low as $10/mo",
+            "includes": "30 letters or packages per month"
+          },
+          {
+            "name": "Standard",
+            "price": "as low as $20/mo",
+            "includes": "60 items, 5 free open & scans"
+          },
+          {
+            "name": "Premium",
+            "price": "as low as $30/mo",
+            "includes": "120 items, 10 free open & scans"
+          },
+          {
+            "name": "Basic Locker",
+            "price": "$4.95/mo",
+            "includes": "$3 processing and $2 forwarding fee per item"
+          },
+          {
+            "name": "Premium Locker",
+            "price": "$9.95/mo",
+            "includes": "$2 processing and $1 forwarding fee per item"
+          }
+        ],
+        "footnote": "Monthly 'as low as' prices are shown for the Local Address plans; the page lists higher prices for some locations. Annual billing is advertised as '2 months free'."
+      },
+      "facts": {
+        "starting_price": {
+          "short": "from $10/mo",
+          "detail": "Local Address plans 'as low as' $10 (Starter), $20 (Standard), $30 (Premium) per month depending on location; Lockers $4.95 and $9.95 per month.",
+          "source": "https://postscanmail.com/pricing",
+          "checked": "2026-12-02"
+        },
+        "scan_fees": {
+          "short": "$2.00/envelope (up to 10 pages)",
+          "detail": "Additional open & scan: $2.00 per envelope for up to 10 pages, then $0.25 per additional page. Extra received item over plan: $0.50 per scan.",
+          "source": "https://postscanmail.com/pricing",
+          "checked": "2026-12-02"
+        },
+        "forwarding_fees": {
+          "short": "$2.00 first item, $0.50 each more + shipping",
+          "detail": "Items can be bundled into one package: $2.00 for the first item, then $0.50 per additional item, plus the cost of shipping.",
+          "source": "https://postscanmail.com/pricing",
+          "checked": "2026-12-02"
+        },
+        "check_deposit": {
+          "short": "Unknown",
+          "detail": "Not stated on the page(s) we checked: check-deposit service",
+          "source": "https://postscanmail.com/pricing",
+          "checked": "2026-12-02",
+          "unknown": true
+        },
+        "cmra_form_1583": {
+          "short": "Form 1583 per recipient",
+          "detail": "Fee table: additional recipients cost $5.00/month and 'Each name will need a 1583 form'. The site links a USPS Form 1583 page.",
+          "source": "https://postscanmail.com/pricing",
+          "checked": "2026-12-02"
+        },
+        "bank_notes": {
+          "short": "Says mail center 'not ideal' for financial institutions",
+          "detail": "The pricing page states: 'A mail center is not ideal for use with financial institutions and/or business registration.'",
+          "source": "https://postscanmail.com/pricing",
+          "checked": "2026-12-02"
+        },
+        "domicile": {
+          "short": "Unknown",
+          "detail": "Not stated on the page(s) we checked: domicile or residency services",
+          "source": "https://postscanmail.com/pricing",
+          "checked": "2026-12-02",
+          "unknown": true
+        },
+        "locations": {
+          "short": "1,000+",
+          "detail": "Homepage title and copy: '1,000+ Locations'.",
+          "source": "https://postscanmail.com/",
+          "checked": "2026-12-02"
+        },
+        "terms": {
+          "short": "Unknown",
+          "detail": "Not stated on the page(s) we checked: cancellation and refund terms",
+          "source": "https://postscanmail.com/pricing",
+          "checked": "2026-12-02",
+          "unknown": true
+        }
+      },
+      "other_notes": [
+        {
+          "text": "Mail is stored free for 14 days (30 days on an annual plan), then $0.05 per envelope per day; packages free for 3 days (7 on annual), then $0.10 per pound per day.",
+          "source": "https://postscanmail.com/pricing"
+        },
+        {
+          "text": "Registered agent service is available for an additional fee, per the page.",
+          "source": "https://postscanmail.com/"
+        }
+      ],
+      "check_before_signup": [
+        "The provider itself says a mail center is not ideal for financial institutions or business registration; read that before choosing it for either."
+      ]
+    },
+    {
+      "slug": "escapees-mail-service",
+      "name": "Escapees Mail Service",
+      "url": "https://escapeesmailservice.com/",
+      "affiliate_url": "",
+      "tagline": "Membership-based RV mail forwarding with a Texas processing center and Texas, Florida or South Dakota domicile addresses.",
+      "best_for": [
+        "Full-time RVers",
+        "Escapees RV Club members"
+      ],
+      "affiliate_program": {
+        "joined": false,
+        "terms": "Not researched this session",
+        "source": "",
+        "checked": "2026-12-02"
+      },
+      "plans": {
+        "source": "https://escapeesmailservice.com/escapees-mail-service-rates-and-categories/",
+        "checked": "2026-12-02",
+        "list": [
+          {
+            "name": "Category A: All Mail Types",
+            "price": "$125/yr",
+            "includes": "All mail forwarded; scanning not available"
+          },
+          {
+            "name": "Category B: Selected Mail Types",
+            "price": "$145/yr",
+            "includes": "Choose mail types to forward; scanning option available"
+          },
+          {
+            "name": "Category C: Custom Mail Sorting",
+            "price": "$175/yr",
+            "includes": "Custom sorting per mail type; scanning option available"
+          },
+          {
+            "name": "Business",
+            "price": "$175/yr",
+            "includes": "Required if your business receives 15 or more pieces of mail per month"
+          }
+        ],
+        "footnote": "Escapees Club membership is required. New accounts need a $50 one-time enrollment fee and a $50 postage deposit."
+      },
+      "facts": {
+        "starting_price": {
+          "short": "$125/yr",
+          "detail": "Category A $125, B $145, C $175 per year; Business $175. Plus $50 enrollment fee and $50 postage deposit for new accounts. Club membership required.",
+          "source": "https://escapeesmailservice.com/escapees-mail-service-rates-and-categories/",
+          "checked": "2026-12-02"
+        },
+        "scan_fees": {
+          "short": "Optional: $10/mo or $100/yr (B and C)",
+          "detail": "Mail scanning is an optional add-on for Category B and C: $10 per month or $100 if paid annually. New B and C subscribers get 3 months free.",
+          "source": "https://escapeesmailservice.com/escapees-mail-service-faq/",
+          "checked": "2026-12-02"
+        },
+        "forwarding_fees": {
+          "short": "Actual postage; $1/package handling",
+          "detail": "FAQ: you pay the actual cost of postage to forward. Packages carry an additional $1.00 handling charge (oversize, any dimension over 30 inches, $5). Certified mail is $0.75 to receive.",
+          "source": "https://escapeesmailservice.com/escapees-mail-service-faq/",
+          "checked": "2026-12-02"
+        },
+        "check_deposit": {
+          "short": "Unknown",
+          "detail": "Not stated on the page(s) we checked: check-deposit service",
+          "source": "https://escapeesmailservice.com/escapees-mail-service-rates-and-categories/",
+          "checked": "2026-12-02",
+          "unknown": true
+        },
+        "cmra_form_1583": {
+          "short": "Yes: Form 1583, must be notarized",
+          "detail": "FAQ: each subscriber completes Form 1583, which must be notarized (online notary allowed). The domicile page describes the service as a 'commercial mail-receiving agent licensed by the U.S. Postal Service'.",
+          "source": "https://escapeesmailservice.com/escapees-mail-service-faq/",
+          "checked": "2026-12-02"
+        },
+        "bank_notes": {
+          "short": "No acceptance claim; refers you to your bank",
+          "detail": "FAQ has a customer-identification note reproducing the federal rule (individuals need a residential or business street address) and says: 'Your Bank or Credit Union will ask you for this information ... Refer all other questions to your Bank or Credit Union.'",
+          "source": "https://escapeesmailservice.com/escapees-mail-service-faq/",
+          "checked": "2026-12-02"
+        },
+        "domicile": {
+          "short": "Texas, Florida, South Dakota",
+          "detail": "All mail is processed in Livingston, TX. If you choose a Florida (Sumter County) or South Dakota (Pennington County) domicile you also get an address there, to be used only for state and domicile-specific mail (driver license, vehicle and voter registration). The FAQ says mail sent to the FL/SD address is forwarded from Texas at $1 per piece and packages sent there are returned to sender.",
+          "source": "https://escapeesmailservice.com/domicile-residency/",
+          "checked": "2026-12-02"
+        },
+        "locations": {
+          "short": "Livingston, TX (main); FL and SD sub-stations",
+          "detail": "Main address 100 Rainbow Dr., Livingston, TX; Florida (Sumter County) and South Dakota (Pennington County) addresses for domicile mail only.",
+          "source": "https://escapeesmailservice.com/domicile-residency/",
+          "checked": "2026-12-02"
+        },
+        "terms": {
+          "short": "Annual; most fees non-refundable",
+          "detail": "You can cancel anytime, but fees other than those marked refundable are non-refundable. USPS rules require six months of forwarding after cancellation, included in the enrollment fee; unused postage is then refunded.",
+          "source": "https://escapeesmailservice.com/escapees-mail-service-rates-and-categories/",
+          "checked": "2026-12-02"
+        }
+      },
+      "other_notes": [
+        {
+          "text": "Members only: you must belong to the Escapees RV Club to subscribe.",
+          "source": "https://escapeesmailservice.com/escapees-mail-service-faq/"
+        },
+        {
+          "text": "The domicile page says Escapees cannot offer legal advice and points to a commercial partner law firm for domicile questions.",
+          "source": "https://escapeesmailservice.com/domicile-residency/"
+        }
+      ],
+      "check_before_signup": [
+        "Check the notice about voting law changes that Escapees posts on its domicile page before choosing South Dakota.",
+        "Sign-up page promotions (for example, enrollment-fee waivers) change; confirm the current terms."
+      ]
+    },
+    {
+      "slug": "st-brendans-isle",
+      "name": "St. Brendan's Isle",
+      "url": "https://www.sbimailservice.com/",
+      "affiliate_url": "",
+      "tagline": "Florida mail forwarding for travelers, RVers and live-aboard cruisers, billed monthly.",
+      "best_for": [
+        "Florida-domicile RVers and boaters",
+        "Part-time travelers who want an inactive status"
+      ],
+      "affiliate_program": {
+        "joined": false,
+        "terms": "Not researched this session",
+        "source": "",
+        "checked": "2026-12-02"
+      },
+      "plans": {
+        "source": "https://www.sbimailservice.com/pricing/",
+        "checked": "2026-12-02",
+        "list": [
+          {
+            "name": "Travelers Special",
+            "price": "$13.99/mo",
+            "includes": "Mail forwarding for travelers, RVers, expatriates and others"
+          },
+          {
+            "name": "Cruiser Home Port",
+            "price": "$15.99/mo",
+            "includes": "Travelers Special plus USCG documentation renewal on request and a marine supply program"
+          },
+          {
+            "name": "Custom Mail Service",
+            "price": "from $29.99/mo",
+            "includes": "Custom-designed service; help with Florida residency, vehicle/vessel and voter registration, driver's license"
+          },
+          {
+            "name": "Add-on: Mail Scan Pro (standard)",
+            "price": "$7.99/mo",
+            "includes": "40 envelope scans/month; $15 sign-up fee"
+          },
+          {
+            "name": "Add-on: Mail Scan Pro (high volume)",
+            "price": "$15.99/mo",
+            "includes": "125 envelope scans/month; $15 sign-up fee"
+          }
+        ]
+      },
+      "facts": {
+        "starting_price": {
+          "short": "$13.99/mo",
+          "detail": "Travelers Special $13.99/mo; Cruiser Home Port $15.99/mo; Custom from $29.99/mo. Optional Mail Scan Pro add-on from $7.99/mo.",
+          "source": "https://www.sbimailservice.com/pricing/",
+          "checked": "2026-12-02"
+        },
+        "scan_fees": {
+          "short": "Add-on: $0.25 over 40 scans; $1.00 to open and scan",
+          "detail": "Mail Scan Pro (standard): $7.99/mo, $15 sign-up, 40 envelope scans per month, $0.25 per scan over; $1.00 to open and scan the contents of any envelope. High volume: $15.99/mo, 125 scans.",
+          "source": "https://www.sbimailservice.com/mail-scan-pro/",
+          "checked": "2026-12-02"
+        },
+        "forwarding_fees": {
+          "short": "Postage + $2.00 per shipment",
+          "detail": "Custom-service page: each shipment is charged actual USPS postage plus a $2.00 handling charge, regardless of the number of pieces. Package storage: $0.10 per day beyond 30 days.",
+          "source": "https://www.sbimailservice.com/custom-mail-service/",
+          "checked": "2026-12-02"
+        },
+        "check_deposit": {
+          "short": "Unknown",
+          "detail": "Not stated on the page(s) we checked: check-deposit service",
+          "source": "https://www.sbimailservice.com/pricing/",
+          "checked": "2026-12-02",
+          "unknown": true
+        },
+        "cmra_form_1583": {
+          "short": "Yes: Form 1583, notarized",
+          "detail": "All clients must complete a notarized Form 1583. Free through the online system; a $25 fee applies if you submit it by mail or email.",
+          "source": "https://www.sbimailservice.com/custom-mail-service/",
+          "checked": "2026-12-02"
+        },
+        "bank_notes": {
+          "short": "Unknown",
+          "detail": "Not stated on the page(s) we checked: whether the address is accepted by banks",
+          "source": "https://www.sbimailservice.com/custom-mail-service/",
+          "checked": "2026-12-02",
+          "unknown": true
+        },
+        "domicile": {
+          "short": "Florida",
+          "detail": "Custom Mail Service page says SBI can help establish Florida residency, register a vessel or vehicle, register to vote and obtain a Florida driver's license.",
+          "source": "https://www.sbimailservice.com/custom-mail-service/",
+          "checked": "2026-12-02"
+        },
+        "locations": {
+          "short": "Offices in Clay County, Florida",
+          "detail": "Custom-service page: 'our offices are located in Clay County'. A street address is assigned.",
+          "source": "https://www.sbimailservice.com/custom-mail-service/",
+          "checked": "2026-12-02"
+        },
+        "terms": {
+          "short": "Monthly billing; balance refunded on exit",
+          "detail": "Custom-service page: service fees billed monthly, no annual fees or dues, $100 opening deposit, and remaining balance refunded when you leave. Inactive account status is offered for part-time RV travelers.",
+          "source": "https://www.sbimailservice.com/custom-mail-service/",
+          "checked": "2026-12-02"
+        }
+      },
+      "other_notes": [
+        {
+          "text": "Custom-service page: you open the account with a $100 deposit, and top up $100 when the balance drops below $10.",
+          "source": "https://www.sbimailservice.com/custom-mail-service/"
+        }
+      ],
+      "check_before_signup": [
+        "Fees on the pricing page and the custom-service page are described separately; confirm which apply to the plan you choose.",
+        "Florida domicile has its own state rules; verify them with the state, not just the provider."
+      ]
+    },
+    {
+      "slug": "americas-mailbox",
+      "name": "America's Mailbox",
+      "url": "https://www.americasmailbox.com/",
+      "affiliate_url": "",
+      "tagline": "South Dakota mail forwarding based in Box Elder, SD, with vehicle registration help and a scanning plan.",
+      "best_for": [
+        "South Dakota domicile RVers",
+        "People who want a South Dakota-based mail service"
+      ],
+      "affiliate_program": {
+        "joined": false,
+        "terms": "Not researched this session",
+        "source": "",
+        "checked": "2026-12-02"
+      },
+      "plans": {
+        "source": "https://www.americasmailbox.com/",
+        "checked": "2026-12-02",
+        "list": [
+          {
+            "name": "Bronze",
+            "price": "$169.99/yr + tax",
+            "includes": "Up to 7 pieces of mail per year; for vehicle registration / home base"
+          },
+          {
+            "name": "Silver",
+            "price": "$189.99/yr + tax",
+            "includes": "All mail forwarded (including junk); only occasional packages"
+          },
+          {
+            "name": "Gold",
+            "price": "$209.99/yr + tax",
+            "includes": "Junk removed before forwarding; medium volume of mail/packages"
+          },
+          {
+            "name": "Platinum",
+            "price": "as low as $249.99/yr + tax",
+            "includes": "Large volume or special handling; worldwide forwarding; resident agent service available"
+          },
+          {
+            "name": "Titanium Plus (scanning)",
+            "price": "as low as $248.99/yr + tax",
+            "includes": "Unlimited exterior scans; interior scans on demand for a small additional fee; 2 GB cloud storage"
+          }
+        ],
+        "footnote": "One lifetime start-up fee of $25.00 per account. Suggested postage fund: $100–$150 (Bronze–Gold), $200–$500 (Platinum), $250 (Titanium Plus). Annual or monthly memberships; 2-month minimum."
+      },
+      "facts": {
+        "starting_price": {
+          "short": "$169.99/yr",
+          "detail": "Bronze $169.99, Silver $189.99, Gold $209.99, Platinum from $249.99, Titanium Plus from $248.99 per year, plus tax and a $25 lifetime start-up fee. Suggested postage fund $100–$500 depending on plan.",
+          "source": "https://www.americasmailbox.com/",
+          "checked": "2026-12-02"
+        },
+        "scan_fees": {
+          "short": "Titanium Plus only: exterior free, interior 'small fee'",
+          "detail": "Titanium Plus: unlimited exterior scans; interior scans on demand for 'a small additional fee' (amount not stated).",
+          "source": "https://www.americasmailbox.com/",
+          "checked": "2026-12-02"
+        },
+        "forwarding_fees": {
+          "short": "Unknown",
+          "detail": "Not stated on the page(s) we checked: per-shipment forwarding or handling fee (postage is drawn from a suggested postage fund)",
+          "source": "https://www.americasmailbox.com/",
+          "checked": "2026-12-02",
+          "unknown": true
+        },
+        "check_deposit": {
+          "short": "Unknown",
+          "detail": "Not stated on the page(s) we checked: check-deposit service",
+          "source": "https://www.americasmailbox.com/",
+          "checked": "2026-12-02",
+          "unknown": true
+        },
+        "cmra_form_1583": {
+          "short": "Unknown",
+          "detail": "Not stated on the page(s) we checked: USPS Form 1583 or CMRA status (the page mentions Patriot Act compliance)",
+          "source": "https://www.americasmailbox.com/",
+          "checked": "2026-12-02",
+          "unknown": true
+        },
+        "bank_notes": {
+          "short": "Unknown",
+          "detail": "Not stated on the page(s) we checked: whether the address is accepted by banks",
+          "source": "https://www.americasmailbox.com/",
+          "checked": "2026-12-02",
+          "unknown": true
+        },
+        "domicile": {
+          "short": "South Dakota",
+          "detail": "Page title and headings: 'SD Mail Forwarding | Vehicle Registration | SD Residency'. Bronze plan is described as for 'vehicle registration / home base'. Main office: 514 Americas Way, Box Elder, SD.",
+          "source": "https://www.americasmailbox.com/",
+          "checked": "2026-12-02"
+        },
+        "locations": {
+          "short": "Box Elder, SD (main office)",
+          "detail": "Americas Mailbox, Inc., 514 Americas Way, Box Elder, SD 57719; the page includes member comments about picking up mail at that location.",
+          "source": "https://www.americasmailbox.com/",
+          "checked": "2026-12-02"
+        },
+        "terms": {
+          "short": "Annual or monthly; 2-month minimum",
+          "detail": "'With our Traditional and Titanium plans, you can choose either Annual or Monthly memberships. (2 Month minimum membership required).'",
+          "source": "https://www.americasmailbox.com/",
+          "checked": "2026-12-02"
+        }
+      },
+      "other_notes": [
+        {
+          "text": "The page lists add-on community services (legal assistance, financial and bookkeeping services, FMCA membership, an RV advisor).",
+          "source": "https://www.americasmailbox.com/"
+        }
+      ],
+      "check_before_signup": [
+        "Ask the provider directly how its mailbox type relates to South Dakota's 'personal mailbox with a mail forwarding service' requirement.",
+        "Forwarding fees and Form 1583 steps are not on the page we checked."
+      ]
+    }
+  ]
+}
