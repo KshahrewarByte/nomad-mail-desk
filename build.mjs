@@ -80,6 +80,7 @@ ${logoHtml}
 <nav class="main" aria-label="Main">
 <a href="${U('/')}"${pth === '/' ? ' aria-current="page"' : ''}>Compare</a>
 <a href="${U('/providers/')}"${pth === '/providers/' ? ' aria-current="page"' : ''}>Providers</a>
+<a href="${U('/compare/')}"${pth.startsWith('/compare') ? ' aria-current="page"' : ''}>Head-to-head</a>
 <a href="${U('/guides/')}"${pth.startsWith('/guides') ? ' aria-current="page"' : ''}>Guides</a>
 <a href="${U('/about/')}"${pth === '/about/' ? ' aria-current="page"' : ''}>Methodology</a>
 </nav></div></header>
@@ -122,7 +123,8 @@ function guideTable(kind) {
 function tokens(html) {
   return html
     .replace(/\{\{p:([a-z0-9-]+)\}\}/g, (_, s) => { if (!bySlug[s]) throw new Error('bad provider token ' + s); return `<a href="${U('/providers/' + s + '/')}">${esc(bySlug[s].name)}</a>`; })
-    .replace(/\{\{table:([a-z]+)\}\}/g, (_, k) => guideTable(k));
+    .replace(/\{\{table:([a-z]+)\}\}/g, (_, k) => guideTable(k))
+    .replace(/\{\{u:(\/[^}]*)\}\}/g, (_, p) => U(p)); // site-internal link with base_path, e.g. {{u:/guides/x/}}
 }
 
 // ---------- pages ----------
@@ -145,6 +147,19 @@ const guides = fs.readdirSync(path.join(ROOT, 'content/guides')).filter(f => f.e
   return meta;
 }).sort((a, b) => a.slug.localeCompare(b.slug));
 
+// head-to-head comparisons: content/compare/<slug>.json (metadata + providers[2..n]) + <slug>.html (hand-written section).
+// The side-by-side tables, plans, unknowns, schema, index and sitemap entries are generated from data/providers.json.
+const COMPARE_DIR = path.join(ROOT, 'content/compare');
+const compares = (fs.existsSync(COMPARE_DIR) ? fs.readdirSync(COMPARE_DIR) : []).filter(f => f.endsWith('.json')).map(f => {
+  const meta = JSON.parse(fs.readFileSync(path.join(COMPARE_DIR, f), 'utf8'));
+  const bodyFile = path.join(COMPARE_DIR, f.replace('.json', '.html'));
+  meta.body = fs.existsSync(bodyFile) ? fs.readFileSync(bodyFile, 'utf8') : '';
+  meta.ps = (meta.providers || []).map(s => { if (!bySlug[s]) throw new Error(`compare ${meta.slug}: unknown provider ${s}`); return bySlug[s]; });
+  if (meta.ps.length < 2) throw new Error(`compare ${meta.slug}: needs at least 2 providers`);
+  return meta;
+}).sort((a, b) => a.slug.localeCompare(b.slug));
+const compareCard = c => `<a class="card" style="text-decoration:none;color:inherit" href="${U('/compare/' + c.slug + '/')}"><h3>${esc(c.h1)}</h3><p>${esc(c.lede)}</p><p class="meta">Updated ${esc(c.updated)}</p></a>`;
+
 // home
 {
   const faq = [
@@ -159,6 +174,8 @@ const guides = fs.readdirSync(path.join(ROOT, 'content/guides')).filter(f => f.e
 <h2>Provider comparison</h2>
 ${comparisonTable()}
 <p class="meta">Data last checked ${esc(site.checked_date)}. Scroll the table sideways on small screens.</p>
+${compares.length ? `<h2>Head-to-head comparisons</h2>
+<div class="cards">${compares.map(compareCard).join('')}</div>` : ''}
 <h2>Start with a guide</h2>
 <div class="cards">${guides.map(g => `<a class="card" style="text-decoration:none;color:inherit" href="${U('/guides/' + g.slug + '/')}"><h3>${esc(g.h1)}</h3><p>${esc(g.lede)}</p></a>`).join('')}</div>
 <h2>Provider pages</h2>
@@ -205,6 +222,7 @@ ${unknowns ? `<ul>${unknowns}</ul>` : '<p>Nothing on our checklist was left unve
 <h2>Check before you sign up</h2>
 <ul>${p.check_before_signup.map(c => `<li>${esc(c)}</li>`).join('')}</ul>
 <p class="meta">All facts on this page were checked on ${esc(data.checked)} from the provider's own pages unless a different source is shown. Providers change prices without notice. See our <a href="${U('/about/')}">methodology</a> and <a href="${U('/affiliate-disclosure/')}">affiliate disclosure</a>.</p>
+${(() => { const cs = compares.filter(c => c.providers.includes(p.slug)); return cs.length ? `<h2>Head-to-head</h2><ul>${cs.map(c => `<li><a href="${U('/compare/' + c.slug + '/')}">${esc(c.h1)}</a></li>`).join('')}</ul>` : ''; })()}
 <p>Compare with the others: <a href="${U('/')}">full comparison table</a>.</p>`;
   addPage(`/providers/${p.slug}/`, layout({
     path: `/providers/${p.slug}/`, title: `${p.name} Review: Plans, Fees & Verified Facts`,
@@ -226,6 +244,35 @@ ${g.faq && g.faq.length ? `<h2>FAQ</h2>${g.faq.map(f => `<details><summary>${esc
   const schema = [{ '@context': 'https://schema.org', '@type': 'Article', headline: g.h1, description: g.description, datePublished: g.published, dateModified: g.updated, inLanguage: 'en-US', mainEntityOfPage: ABS + '/guides/' + g.slug + '/', author: { '@type': 'Organization', name: site.name }, publisher: { '@type': 'Organization', name: site.name } }];
   if (g.faq && g.faq.length) schema.push({ '@context': 'https://schema.org', '@type': 'FAQPage', mainEntity: g.faq.map(f => ({ '@type': 'Question', name: f.q, acceptedAnswer: { '@type': 'Answer', text: f.a } })) });
   addPage(`/guides/${g.slug}/`, layout({ path: `/guides/${g.slug}/`, title: g.title, description: g.description, body, schema, type: 'article', crumbs: [{ name: 'Home', path: '/' }, { name: 'Guides', path: '/guides/' }, { name: g.h1, path: `/guides/${g.slug}/` }] }), g.updated);
+}
+
+// compare index + pages (modelled on the guides loop)
+if (compares.length) addPage('/compare/', layout({
+  path: '/compare/', title: 'Head-to-Head Virtual Mailbox Comparisons', description: 'Side-by-side virtual mailbox comparisons built only from facts checked on each provider\'s own pages, with sources, dates and unknowns marked.',
+  body: `<h1>Head-to-head comparisons</h1><p class="lede">Two providers side by side, using the same sourced and dated facts as the main table, plus a worked cost example.</p><div class="cards">${compares.map(compareCard).join('')}</div>`,
+  crumbs: [{ name: 'Home', path: '/' }, { name: 'Head-to-head', path: '/compare/' }]
+}));
+for (const c of compares) {
+  const ps = c.ps;
+  const rowsSpec = c.rows ? FACT_ROWS.filter(([k]) => c.rows.includes(k)) : FACT_ROWS;
+  const factCell = f => !f || f.unknown ? `<span class="unk">Unknown</span><span class="sub">${esc(f ? f.detail : '')}</span>${f ? sourceLine(f) : ''}` : `<strong>${esc(f.short)}</strong><span class="sub">${esc(f.detail)}</span>${sourceLine(f)}`;
+  const side = `<div class="tablewrap" role="region" aria-label="Side-by-side comparison" tabindex="0"><table><thead><tr><th scope="col">Fact</th>${ps.map(p => `<th scope="col"><a href="${U('/providers/' + p.slug + '/')}">${esc(p.name)}</a></th>`).join('')}</tr></thead><tbody>${rowsSpec.map(([k, label]) => `<tr><th scope="row">${esc(label)}</th>${ps.map(p => `<td>${factCell(p.facts[k])}</td>`).join('')}</tr>`).join('')}</tbody></table></div>`;
+  const plans = ps.map(p => `<h3>${esc(p.name)}</h3><div class="tablewrap"><table><thead><tr><th scope="col">Plan</th><th scope="col">Price</th><th scope="col">What the page lists</th></tr></thead><tbody>${p.plans.list.map(pl => `<tr><th scope="row">${esc(pl.name)}</th><td>${esc(pl.price)}</td><td>${esc(pl.includes)}</td></tr>`).join('')}</tbody></table></div><p class="src">Source: <a href="${esc(p.plans.source)}" rel="noopener">${esc(host(p.plans.source))}</a> · checked ${esc(p.plans.checked)}</p>`).join('');
+  const notes = ps.filter(p => p.other_notes && p.other_notes.length).map(p => `<h3>${esc(p.name)}</h3><ul>${p.other_notes.map(n => `<li>${esc(n.text)} <span class="src">Source: <a href="${esc(n.source)}" rel="noopener">${esc(host(n.source))}</a>${n.checked ? ' · checked ' + esc(n.checked) : ''}</span></li>`).join('')}</ul>`).join('');
+  const unknowns = ps.flatMap(p => rowsSpec.filter(([k]) => p.facts[k].unknown).map(([k, label]) => `<li><strong>${esc(p.name)} — ${esc(label)}:</strong> ${esc(p.facts[k].detail.replace(/^Not stated on the page\(s\) we checked: /, ''))} (checked ${esc(p.facts[k].checked)})</li>`)).join('');
+  const buttons = ps.map(p => `<a class="btn${p === ps[0] ? '' : ' alt'}" href="${esc(outbound(p))}" rel="${outRel(p)}" target="_blank">Visit ${esc(p.name)}</a>`).join(' ');
+  const body = `<article class="prose" style="max-width:none"><h1>${esc(c.h1)}</h1><p class="lede">${esc(c.lede)}</p><p class="meta">Published ${esc(c.published)} · Updated ${esc(c.updated)} · ${ps.some(p => p.affiliate_url) ? 'Contains affiliate links — see disclosure' : 'No affiliate links on this page'}</p>
+<h2>Side by side</h2>${side}
+<p class="meta">Each cell shows the provider's own wording, its source page and the date we checked it. Scroll sideways on small screens.</p>
+${tokens(c.body)}
+<h2>Plans as listed</h2>${plans}
+${notes ? `<h2>Other verified notes</h2>${notes}` : ''}
+<h2>What we could not verify</h2>${unknowns ? `<ul>${unknowns}</ul>` : '<p>Nothing on our checklist was left unverified.</p>'}
+<p>${buttons}</p><p class="meta">${ps.some(p => p.affiliate_url) ? 'Some of these are affiliate links; see the <a href="' + U('/affiliate-disclosure/') + '">disclosure</a>.' : 'Plain provider links (no affiliate relationship).'} Full fact sheets: ${ps.map(p => `<a href="${U('/providers/' + p.slug + '/')}">${esc(p.name)}</a>`).join(' · ')} · <a href="${U('/')}">all providers</a>.</p>
+${c.faq && c.faq.length ? `<h2>FAQ</h2>${c.faq.map(f => `<details><summary>${esc(f.q)}</summary><p>${esc(f.a)}</p></details>`).join('')}` : ''}</article>`;
+  const schema = [{ '@context': 'https://schema.org', '@type': 'Article', headline: c.h1, description: c.description, datePublished: c.published, dateModified: c.updated, inLanguage: 'en-US', mainEntityOfPage: ABS + '/compare/' + c.slug + '/', author: { '@type': 'Organization', name: site.name }, publisher: { '@type': 'Organization', name: site.name }, about: ps.map(p => ({ '@type': 'Organization', name: p.name, url: p.url })) }];
+  if (c.faq && c.faq.length) schema.push({ '@context': 'https://schema.org', '@type': 'FAQPage', mainEntity: c.faq.map(f => ({ '@type': 'Question', name: f.q, acceptedAnswer: { '@type': 'Answer', text: f.a } })) });
+  addPage(`/compare/${c.slug}/`, layout({ path: `/compare/${c.slug}/`, title: c.title, description: c.description, body, schema, type: 'article', crumbs: [{ name: 'Home', path: '/' }, { name: 'Head-to-head', path: '/compare/' }, { name: c.h1, path: `/compare/${c.slug}/` }] }), c.updated);
 }
 
 // affiliate disclosure

@@ -20,7 +20,7 @@
       },
       "plans": {
         "source": "https://travelingmailbox.com/pricing",
-        "checked": "2026-12-02",
+        "checked": "2026-12-03",
         "list": [
           {
             "name": "Basic",
@@ -44,71 +44,85 @@
           "short": "$15/mo",
           "detail": "Basic $15/mo, Extended $25/mo, Small Business $55/mo. An annual plan gets 2 months free; month-to-month is available.",
           "source": "https://travelingmailbox.com/pricing",
-          "checked": "2026-12-02"
+          "checked": "2026-12-03"
         },
         "scan_fees": {
           "short": "Included; overage $0.25/envelope, $0.50/page",
-          "detail": "Every received envelope is scanned and does not count against page scans. Over your allotment: $0.25 per extra envelope and $0.50 per extra page scan. The page says unused scans roll over.",
+          "detail": "Every received envelope is scanned and does not count against page scans. Over your allotment: $0.25 per extra envelope and $0.50 per extra page scan. Rollover is stated inconsistently: the plan cards say 'Your Scans Rollover' on all three plans, but the fee note says Extended, Small Business and Enterprise plans roll over unused scans.",
           "source": "https://travelingmailbox.com/pricing",
-          "checked": "2026-12-02"
+          "checked": "2026-12-03"
         },
         "forwarding_fees": {
           "short": "Postage + $2 per shipment",
           "detail": "$2 per shipment, not per piece; consolidation at no extra charge; USPS, FedEx and UPS; forwards anywhere in the world.",
           "source": "https://travelingmailbox.com/pricing",
-          "checked": "2026-12-02"
+          "checked": "2026-12-03"
         },
         "check_deposit": {
           "short": "$4.95 per check + postage",
           "detail": "The check is endorsed 'For Deposit Only' and mailed to your bank.",
           "source": "https://travelingmailbox.com/pricing",
-          "checked": "2026-12-02"
+          "checked": "2026-12-03"
         },
         "cmra_form_1583": {
-          "short": "Unknown",
-          "detail": "Not stated on the page(s) we checked: USPS Form 1583 or CMRA status",
-          "source": "https://travelingmailbox.com/pricing",
-          "checked": "2026-12-02",
-          "unknown": true
+          "short": "Yes: Form 1583 per adult, verified on a Zoom call",
+          "detail": "Form 1583 page: complete the form in your account, then meet an account manager on Zoom who checks one photo ID and one proof-of-address document and witnesses your electronic signature ('Skip the separate notary appointment'); works from overseas; each adult needs a separate form. Note: the Terms of Service (last updated November 24, 2026) still say you agree to submit a notarized Form 1583 with two IDs, so confirm which process applies when you sign up.",
+          "source": [
+            "https://travelingmailbox.com/the-usps-form-1583",
+            "https://travelingmailbox.com/traveling-mailbox-terms-of-service"
+          ],
+          "checked": "2026-12-03"
         },
         "bank_notes": {
           "short": "Unknown",
           "detail": "Not stated on the page(s) we checked: whether the address is accepted by banks",
-          "source": "https://travelingmailbox.com/pricing",
-          "checked": "2026-12-02",
+          "source": [
+            "https://travelingmailbox.com/pricing",
+            "https://travelingmailbox.com/",
+            "https://travelingmailbox.com/the-usps-form-1583",
+            "https://travelingmailbox.com/traveling-mailbox-terms-of-service"
+          ],
+          "checked": "2026-12-03",
           "unknown": true
         },
         "domicile": {
           "short": "Not advertised",
           "detail": "The FAQ says you do not need to live in a particular state to use the service, and that most people use its Sanford, NC home-base location. No domicile or residency service is described on the pricing page.",
           "source": "https://travelingmailbox.com/pricing",
-          "checked": "2026-12-02"
+          "checked": "2026-12-03"
         },
         "locations": {
           "short": "Several; home base Sanford, NC",
           "detail": "FAQ: 'We provide multiple locations to choose from but most people use our home base location in Sanford, NC.' Number of locations not stated.",
           "source": "https://travelingmailbox.com/pricing",
-          "checked": "2026-12-02"
+          "checked": "2026-12-03"
         },
         "terms": {
           "short": "Month-to-month, no contract",
-          "detail": "FAQ: no contracts; month-to-month or annual with 2 months free; 10% monthly discount for active-duty military and veterans.",
+          "detail": "FAQ: no contracts; month-to-month, or an annual plan with 2 months free ('Annual plans are refundable on a monthly schedule'); 10% monthly discount for active-duty military and veterans.",
           "source": "https://travelingmailbox.com/pricing",
-          "checked": "2026-12-02"
+          "checked": "2026-12-03"
         }
       },
       "other_notes": [
         {
           "text": "Mail shredding is free. Junk mail you mark as junk does not count toward plan limits.",
-          "source": "https://travelingmailbox.com/pricing"
+          "source": "https://travelingmailbox.com/pricing",
+          "checked": "2026-12-03"
         },
         {
           "text": "Envelopes are held free for 30 days, then shredded unless you request a hold ($1 per envelope per month). Packages: first 30 days free, then $0.10 per lb per day.",
-          "source": "https://travelingmailbox.com/pricing"
+          "source": "https://travelingmailbox.com/pricing",
+          "checked": "2026-12-03"
+        },
+        {
+          "text": "Package storage: first 30 days free, then $0.10 per lb per day. 10% monthly discount for active-duty military and veterans.",
+          "source": "https://travelingmailbox.com/pricing",
+          "checked": "2026-12-03"
         }
       ],
       "check_before_signup": [
-        "Confirm CMRA/Form 1583 steps and which mailbox location you will be assigned; the pages we checked do not describe them.",
+        "Confirm which Form 1583 process applies (the Form 1583 page describes a Zoom verification with no separate notary; the Terms of Service still mention a notarized form) and which mailbox location you will be assigned.",
         "Ask the bank you plan to use whether it accepts a mailbox address (see our bank guide)."
       ]
     },
@@ -464,7 +478,7 @@
       },
       "plans": {
         "source": "https://virtualmail.com/pricing",
-        "checked": "2026-12-02",
+        "checked": "2026-12-03",
         "list": [
           {
             "name": "Starter",
@@ -498,67 +512,80 @@
           "short": "$39/mo",
           "detail": "Starter $39, Essentials $59, Premium $119, Startup $179, Business $299 per month; plans auto-renew monthly.",
           "source": "https://virtualmail.com/pricing",
-          "checked": "2026-12-02"
+          "checked": "2026-12-03"
         },
         "scan_fees": {
           "short": "Included to plan limit; $3/item over; scans free up to 20 pages",
           "detail": "Each plan includes a monthly count of pieces received, opened and scanned. Over the limit: $3 per item received. Scanning is free for documents of 20 pages or less; $0.15 per page beyond that.",
           "source": "https://virtualmail.com/pricing",
-          "checked": "2026-12-02"
+          "checked": "2026-12-03"
         },
         "forwarding_fees": {
           "short": "Domestic from $1.25 + postage; international $5 + postage",
           "detail": "Domestic $1.25 per shipment plus postage and $1 per item; international $5 per shipment plus postage and $1 per item; expedited $10 per shipment plus postage.",
           "source": "https://virtualmail.com/pricing",
-          "checked": "2026-12-02"
+          "checked": "2026-12-03"
         },
         "check_deposit": {
           "short": "$10/check, or $39/mo with 5 checks",
           "detail": "$10 per check without a subscription; or a $39/month subscription with 5 checks included and $2 per additional check. Expedited: $20 per check.",
           "source": "https://virtualmail.com/pricing",
-          "checked": "2026-12-02"
+          "checked": "2026-12-03"
         },
         "cmra_form_1583": {
           "short": "Yes: Form 1583 for every recipient",
           "detail": "FAQ: 'The U.S. Postal Service requires a valid Form 1583 on file for every person who receives mail at a virtual address'; the site provides a free self-serve online way to complete it.",
           "source": "https://virtualmail.com/",
-          "checked": "2026-12-02"
+          "checked": "2026-12-03"
         },
         "bank_notes": {
           "short": "Unknown",
           "detail": "Not stated on the page(s) we checked: whether the address is accepted by banks (the FAQ says the address can be used for LLC/business registration in most states)",
-          "source": "https://virtualmail.com/",
-          "checked": "2026-12-02",
+          "source": [
+            "https://virtualmail.com/pricing",
+            "https://virtualmail.com/"
+          ],
+          "checked": "2026-12-03",
           "unknown": true
         },
         "domicile": {
           "short": "Unknown",
           "detail": "Not stated on the page(s) we checked: domicile or residency services",
-          "source": "https://virtualmail.com/pricing",
-          "checked": "2026-12-02",
+          "source": [
+            "https://virtualmail.com/pricing",
+            "https://virtualmail.com/"
+          ],
+          "checked": "2026-12-03",
           "unknown": true
         },
         "locations": {
           "short": "52 street addresses in 43 states + DC",
           "detail": "Homepage: 'Choose from 52 real street addresses across 43 states'; elsewhere 'locations to choose from in 43 states and Washington, D.C.'",
           "source": "https://virtualmail.com/",
-          "checked": "2026-12-02"
+          "checked": "2026-12-03"
         },
         "terms": {
           "short": "30-day money-back on the monthly fee; cancel anytime",
           "detail": "Monthly subscription fee refundable within 30 days, but usage fees (storage, shipping, check deposit) still apply.",
           "source": "https://virtualmail.com/",
-          "checked": "2026-12-02"
+          "checked": "2026-12-03"
         }
       },
       "other_notes": [
         {
           "text": "No physical pickup: the FAQ says you cannot pick up mail or packages at Virtual Mail addresses.",
-          "source": "https://virtualmail.com/"
+          "source": "https://virtualmail.com/",
+          "checked": "2026-12-03"
         },
         {
           "text": "Site states the service is built on Earth Class Mail, now part of LegalZoom.",
-          "source": "https://virtualmail.com/"
+          "source": "https://virtualmail.com/",
+          "checked": "2026-12-03"
+        },
+        {
+          "text": "Physical mail storage: letters free for 30 days, then $1.50 per month; packages free for 10 days, then $15 per pound per month.",
+          "source": "https://virtualmail.com/pricing",
+          "checked": "2026-12-03"
         }
       ],
       "check_before_signup": [

@@ -30,6 +30,7 @@ for (const f of files) {
   if (!/<title>[^<]{10,}/.test(html) || !/name="description" content="[^"]{50,}/.test(html) || !/rel="canonical"/.test(html)) errs.push(`${path.relative(PUB, f)}: weak/missing title, description or canonical`);
   for (const m of html.matchAll(/(?:href|src)="([^"#]+)(?:#[^"]*)?"/g)) {
     let u = m[1]; if (/^(https?:|mailto:|tel:)/.test(u)) continue;
+    if (base && u.startsWith('/') && !u.startsWith(base + '/')) { errs.push(`${path.relative(PUB, f)}: internal link missing base_path ${m[1]}`); continue; }
     if (base && u.startsWith(base)) u = u.slice(base.length);
     if (!u.startsWith('/')) continue;
     let t = path.join(PUB, u); if (u.endsWith('/')) t = path.join(t, 'index.html');
