@@ -1,0 +1,17 @@
+{
+  "slug": "traveling-mailbox-vs-ipostal1",
+  "title": "Traveling Mailbox vs iPostal1: Prices, Forwarding Fees & Form 1583",
+  "h1": "Traveling Mailbox vs iPostal1",
+  "description": "Traveling Mailbox ($15/mo, scans included, postage + $2 per shipment) vs iPostal1 ($9.99/mo, $2.25 per content scan, real-time shipping quotes): plans, fees, Form 1583 and worked costs. Sourced, checked 2026-12-04.",
+  "lede": "iPostal1 has the lower sticker price ($9.99 a month at a Standard location) and 4,250+ addresses to choose from; Traveling Mailbox ($15 a month) includes content scans that iPostal1 charges for one envelope at a time. Here is how the published fees compare, checked on both providers' own pages on 2026-12-04.",
+  "published": "2026-12-04",
+  "updated": "2026-12-04",
+  "providers": ["traveling-mailbox", "ipostal1"],
+  "faq": [
+    {"q": "Which is cheaper, Traveling Mailbox or iPostal1?", "a": "It depends on how much mail you open. iPostal1's plan is cheaper ($9.99 versus $15 a month at a Standard location), but it charges $2.25 for each envelope you have opened and scanned. In our worked examples (before postage and tax) iPostal1 was cheaper if you forward mail without opening it, about the same at 3 scans a month, and much more expensive for a small business that opens all 30 letters a month."},
+    {"q": "What does iPostal1 charge to forward mail?", "a": "iPostal1's pricing page lists forwarding as 'See real-time shipping prices' and does not list a separate per-shipment handling fee. Consolidating letters is free; consolidating packages or letter packs is $1.95 each, and packaging materials may be charged. Its pages do not say whether the shipping quote includes any markup over the carrier's rate (checked 2026-12-04). Traveling Mailbox charges postage plus $2 per shipment, not per item."},
+    {"q": "Do I need a notary for Form 1583?", "a": "At iPostal1, yes for U.S. locations: the form must be notarized and filed with two forms of ID, either in front of your mail center (some charge a small fee) or through iPostal1's online notary provider for $25. Traveling Mailbox's Form 1583 page describes a Zoom call with an account manager instead of a separate notary, but its Terms of Service (last updated November 24, 2026) still mention a notarized form, so confirm with Traveling Mailbox."},
+    {"q": "Can I pick up mail in person?", "a": "iPostal1's FAQ says you can pick up mail at your location during business hours and that some locations charge a small fee. Traveling Mailbox's pages we checked do not say either way."},
+    {"q": "Will my bank accept a Traveling Mailbox or iPostal1 address?", "a": "Neither provider's pages that we checked say. One Reddit user reported a bank declining an iPostal1 address; that is an unverified anecdote. Ask your bank before you pay for either."}
+  ]
+}

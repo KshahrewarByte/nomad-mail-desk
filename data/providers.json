@@ -20,7 +20,7 @@
       },
       "plans": {
         "source": "https://travelingmailbox.com/pricing",
-        "checked": "2026-12-03",
+        "checked": "2026-12-04",
         "list": [
           {
             "name": "Basic",
@@ -44,25 +44,25 @@
           "short": "$15/mo",
           "detail": "Basic $15/mo, Extended $25/mo, Small Business $55/mo. An annual plan gets 2 months free; month-to-month is available.",
           "source": "https://travelingmailbox.com/pricing",
-          "checked": "2026-12-03"
+          "checked": "2026-12-04"
         },
         "scan_fees": {
           "short": "Included; overage $0.25/envelope, $0.50/page",
           "detail": "Every received envelope is scanned and does not count against page scans. Over your allotment: $0.25 per extra envelope and $0.50 per extra page scan. Rollover is stated inconsistently: the plan cards say 'Your Scans Rollover' on all three plans, but the fee note says Extended, Small Business and Enterprise plans roll over unused scans.",
           "source": "https://travelingmailbox.com/pricing",
-          "checked": "2026-12-03"
+          "checked": "2026-12-04"
         },
         "forwarding_fees": {
           "short": "Postage + $2 per shipment",
           "detail": "$2 per shipment, not per piece; consolidation at no extra charge; USPS, FedEx and UPS; forwards anywhere in the world.",
           "source": "https://travelingmailbox.com/pricing",
-          "checked": "2026-12-03"
+          "checked": "2026-12-04"
         },
         "check_deposit": {
           "short": "$4.95 per check + postage",
           "detail": "The check is endorsed 'For Deposit Only' and mailed to your bank.",
           "source": "https://travelingmailbox.com/pricing",
-          "checked": "2026-12-03"
+          "checked": "2026-12-04"
         },
         "cmra_form_1583": {
           "short": "Yes: Form 1583 per adult, verified on a Zoom call",
@@ -89,36 +89,36 @@
           "short": "Not advertised",
           "detail": "The FAQ says you do not need to live in a particular state to use the service, and that most people use its Sanford, NC home-base location. No domicile or residency service is described on the pricing page.",
           "source": "https://travelingmailbox.com/pricing",
-          "checked": "2026-12-03"
+          "checked": "2026-12-04"
         },
         "locations": {
           "short": "Several; home base Sanford, NC",
           "detail": "FAQ: 'We provide multiple locations to choose from but most people use our home base location in Sanford, NC.' Number of locations not stated.",
           "source": "https://travelingmailbox.com/pricing",
-          "checked": "2026-12-03"
+          "checked": "2026-12-04"
         },
         "terms": {
           "short": "Month-to-month, no contract",
           "detail": "FAQ: no contracts; month-to-month, or an annual plan with 2 months free ('Annual plans are refundable on a monthly schedule'); 10% monthly discount for active-duty military and veterans.",
           "source": "https://travelingmailbox.com/pricing",
-          "checked": "2026-12-03"
+          "checked": "2026-12-04"
         }
       },
       "other_notes": [
         {
           "text": "Mail shredding is free. Junk mail you mark as junk does not count toward plan limits.",
           "source": "https://travelingmailbox.com/pricing",
-          "checked": "2026-12-03"
+          "checked": "2026-12-04"
         },
         {
           "text": "Envelopes are held free for 30 days, then shredded unless you request a hold ($1 per envelope per month). Packages: first 30 days free, then $0.10 per lb per day.",
           "source": "https://travelingmailbox.com/pricing",
-          "checked": "2026-12-03"
+          "checked": "2026-12-04"
         },
         {
           "text": "Package storage: first 30 days free, then $0.10 per lb per day. 10% monthly discount for active-duty military and veterans.",
           "source": "https://travelingmailbox.com/pricing",
-          "checked": "2026-12-03"
+          "checked": "2026-12-04"
         }
       ],
       "check_before_signup": [
@@ -246,99 +246,151 @@
         "checked": "2026-12-02"
       },
       "plans": {
-        "source": "https://ipostal1.com/",
-        "checked": "2026-12-02",
+        "source": "https://ipostal1.com/virtual-mailing-address-plans-pricing.php",
+        "checked": "2026-12-04",
+        "footnote": "Prices shown are iPostal1's starting prices. Its footnote: 'Plan pricing varies by Standard, Select, Premium, or Prestige mailbox locations. Plus applicable taxes.' Its FAQ: roughly 90% of locations are Standard; Select +$10, Premium +$20, Prestige +$30.",
         "list": [
           {
-            "name": "Virtual Mailing Address",
-            "price": "from $9.99/mo",
-            "includes": "Real street address; view and manage mail and packages online (personal use)"
+            "name": "Virtual Mailing Address, 30 items",
+            "price": "$9.99/mo or $99/yr",
+            "includes": "30 mail items per month; personal use, up to 6 recipient names (no company name)"
           },
           {
-            "name": "Virtual Business Address",
-            "price": "from $14.99/mo",
-            "includes": "Everything in Virtual Mailing Address plus mail in a business name and business registration use"
+            "name": "Virtual Mailing Address, 60 items",
+            "price": "$14.99/mo or $149/yr",
+            "includes": "60 mail items per month"
           },
           {
-            "name": "Virtual Office",
-            "price": "from $39.99/mo",
-            "includes": "Business Address features plus local or toll-free phone and fax"
+            "name": "Virtual Mailing Address, 120 items",
+            "price": "$24.99/mo or $249/yr",
+            "includes": "120 mail items per month"
+          },
+          {
+            "name": "Virtual Mailing Address, 240 items",
+            "price": "$39.99/mo or $399/yr",
+            "includes": "240 mail items per month"
           }
         ]
       },
       "facts": {
         "starting_price": {
           "short": "$9.99/mo",
-          "detail": "Virtual Mailing Address from $9.99/mo; Virtual Business Address from $14.99/mo; Virtual Office from $39.99/mo. The page footnote says plan pricing varies by 'Standard', 'Select', 'Premium' or 'Prestige' mailbox location.",
-          "source": "https://ipostal1.com/",
-          "checked": "2026-12-02"
+          "detail": "Personal Virtual Mailing Address plans: $9.99, $14.99, $24.99 or $39.99 a month for 30, 60, 120 or 240 mail items; Virtual Business Address plans $14.99, $19.99, $29.99 or $44.99 for the same item counts; Virtual Office (phone and fax) from $39.99. Yearly plans cost 10 months and include 2 months free. These are Standard-location prices: the FAQ says roughly 90% of locations are Standard, and Select, Premium and Prestige addresses cost $10, $20 or $30 more. Plus taxes.",
+          "source": [
+            "https://ipostal1.com/virtual-mailing-address-plans-pricing.php",
+            "https://ipostal1.com/virtual-business-address-plans-pricing.php",
+            "https://ipostal1.com/faq"
+          ],
+          "checked": "2026-12-04"
         },
         "scan_fees": {
-          "short": "Unknown",
-          "detail": "Not stated on the page(s) we checked: per-scan or per-page fees (the page says you can request a scan of mail content; fees are not listed)",
-          "source": "https://ipostal1.com/",
-          "checked": "2026-12-02",
-          "unknown": true
+          "short": "Outside photo included; content scan $2.25 per envelope",
+          "detail": "A picture of the outside of every item is included up to the plan's monthly item limit. Opening and scanning the contents costs $2.25 per envelope for up to 10 pages, then $0.25 per page; prepaid scan-or-shred bundles are $10 for 5, $18 for 10 or $30 for 20 (non-refundable, no expiry). Items over the plan maximum cost $0.35 each. Discarded junk mail does not count toward the item limit.",
+          "source": [
+            "https://ipostal1.com/services-pricing.php",
+            "https://ipostal1.com/faq"
+          ],
+          "checked": "2026-12-04"
         },
         "forwarding_fees": {
-          "short": "Unknown",
-          "detail": "Not stated on the page(s) we checked: forwarding fee schedule (the page says real-time shipping prices are shown at request time)",
-          "source": "https://ipostal1.com/",
-          "checked": "2026-12-02",
-          "unknown": true
+          "short": "Shipping at a real-time quote; no separate handling fee listed",
+          "detail": "The pricing page lists forwarding as 'See real-time shipping prices; select carrier and level of service preferred' and lists no per-shipment handling fee. Consolidating letters is free; consolidating packages or letter packs costs $1.95 each, magazines $1.95 for any number, and packaging materials may be charged. Extra insurance is $4 per $100. The FAQ says forwarding cost is not included in the subscription; international shipping is not available at all locations. Whether the quoted shipping price is the carrier's retail rate or includes a markup is not stated.",
+          "source": [
+            "https://ipostal1.com/services-pricing.php",
+            "https://ipostal1.com/faq"
+          ],
+          "checked": "2026-12-04"
         },
         "check_deposit": {
-          "short": "By mail where offered; fee not stated",
-          "detail": "'If your bank accepts deposits by mail, we can do it for you ... Not available at all locations.' No fee stated.",
-          "source": "https://ipostal1.com/",
-          "checked": "2026-12-02"
+          "short": "$4.95 per deposit of up to 5 checks + scan + shipping",
+          "detail": "'Check deposit by mail (offered at most locations): $4.95 to deposit up to 5 checks, plus the cost of check scan(s) and trackable shipping. Check deposit only available in the US.' The home page adds: 'If your bank accepts deposits by mail'.",
+          "source": [
+            "https://ipostal1.com/services-pricing.php",
+            "https://ipostal1.com/"
+          ],
+          "checked": "2026-12-04"
         },
         "cmra_form_1583": {
-          "short": "Yes: Form 1583, notarized",
-          "detail": "For U.S. locations the USPS requires Form 1583 to be completed, notarized and filed with two forms of ID; the page says your mail center may allow you to sign in its presence for a small fee.",
-          "source": "https://ipostal1.com/",
-          "checked": "2026-12-02"
+          "short": "Yes: notarized Form 1583 + two IDs ($25 online notary)",
+          "detail": "For U.S. locations Form 1583 must be completed, notarized and filed with two forms of ID. You can sign in front of your mail center if it offers this (some charge a small fee), or use iPostal1's online notary provider for $25. Each adult, including a spouse, needs a separate form, and each new mailbox location needs a new form. U.S. locations are USPS-approved CMRAs.",
+          "source": [
+            "https://ipostal1.com/faq",
+            "https://ipostal1.com/",
+            "https://ipostal1.com/docs/tos/US%20-%20TOS%20-%20Terms%20of%20Service%20-%20Virtual%20Mail%20-%20Customers%20-%20FINAL%20-%2011%2003%202026.pdf"
+          ],
+          "checked": "2026-12-04"
         },
         "bank_notes": {
           "short": "Unknown",
-          "detail": "Not stated on the page(s) we checked: whether the address is accepted by banks",
-          "source": "https://ipostal1.com/",
-          "checked": "2026-12-02",
+          "detail": "Not stated on the page(s) we checked: whether banks accept the address (the check-deposit text only says 'if your bank accepts deposits by mail')",
+          "source": [
+            "https://ipostal1.com/",
+            "https://ipostal1.com/faq",
+            "https://ipostal1.com/services-pricing.php"
+          ],
+          "checked": "2026-12-04",
           "unknown": true
         },
         "domicile": {
           "short": "Unknown",
-          "detail": "Not stated on the page(s) we checked: domicile or residency services",
-          "source": "https://ipostal1.com/",
-          "checked": "2026-12-02",
+          "detail": "Not stated on the page(s) we checked: domicile or residency services (the FAQ says customers have used addresses for business registration or DMV needs and that 'the laws vary by state')",
+          "source": [
+            "https://ipostal1.com/",
+            "https://ipostal1.com/faq"
+          ],
+          "checked": "2026-12-04",
           "unknown": true
         },
         "locations": {
           "short": "4,250+ (US and international)",
-          "detail": "Homepage: 'Choose a location from over 4,250 real physical street addresses.'",
-          "source": "https://ipostal1.com/",
-          "checked": "2026-12-02"
+          "detail": "'Choose a location from over 4,250 real physical street addresses.' The FAQ says most are retail pack-and-ship stores or coworking centers, and all U.S. locations are USPS-approved CMRAs. The Terms of Service describe iPostal1 as a technology provider and the mail centers as independently operated.",
+          "source": [
+            "https://ipostal1.com/",
+            "https://ipostal1.com/faq",
+            "https://ipostal1.com/docs/tos/US%20-%20TOS%20-%20Terms%20of%20Service%20-%20Virtual%20Mail%20-%20Customers%20-%20FINAL%20-%2011%2003%202026.pdf"
+          ],
+          "checked": "2026-12-04"
         },
         "terms": {
-          "short": "Unknown",
-          "detail": "Not stated on the page(s) we checked: cancellation and refund terms",
-          "source": "https://ipostal1.com/",
-          "checked": "2026-12-02",
-          "unknown": true
+          "short": "Month-to-month, no cancellation fee; 30-day refund if unused",
+          "detail": "FAQ: no minimum contract and no sign-up or cancellation fees; plans auto-renew until cancelled; full refund of the mailbox rental fee within the first 30 days if the account was not used; prepaid yearly plans are non-refundable after the first 30 days. The Terms of Service (last updated November 30, 2026) say fees are otherwise non-refundable and cancelling does not refund the current billing period.",
+          "source": [
+            "https://ipostal1.com/faq",
+            "https://ipostal1.com/virtual-mailing-address-plans-pricing.php",
+            "https://ipostal1.com/docs/tos/US%20-%20TOS%20-%20Terms%20of%20Service%20-%20Virtual%20Mail%20-%20Customers%20-%20FINAL%20-%2011%2003%202026.pdf"
+          ],
+          "checked": "2026-12-04"
         }
       },
       "other_notes": [
         {
-          "text": "Registered agent service is an add-on at $99/year in the states listed on the page (not all states).",
-          "source": "https://ipostal1.com/"
+          "text": "Registered agent service is an add-on at $99/year with any business plan, in the states listed on the page (not all states).",
+          "source": "https://ipostal1.com/services-pricing.php",
+          "checked": "2026-12-04"
         },
         {
-          "text": "The page says you can save up to 80% on international shipping from the U.S. using its 'Discounted International Forwarding' locations.",
-          "source": "https://ipostal1.com/"
+          "text": "The home page says you can save up to 80% on international shipping from the U.S. using its 'Discounted International Forwarding' locations.",
+          "source": "https://ipostal1.com/",
+          "checked": "2026-12-04"
+        },
+        {
+          "text": "Business plans (mail in a company name; 1 company name and up to 6 recipient names): $14.99, $19.99, $29.99 or $44.99 a month for 30, 60, 120 or 240 mail items, Standard locations.",
+          "source": "https://ipostal1.com/virtual-business-address-plans-pricing.php",
+          "checked": "2026-12-04"
+        },
+        {
+          "text": "Free storage: 30 days for mail, letter packs and packages under 12x12x12 in.; 10 days for mid-size packages; 5 days for packages at or over 24x17x12 in. After that: $1.10 per letter per month, packages $1.10 per pound per month, 10 days or 5 days by size.",
+          "source": "https://ipostal1.com/virtual-mailing-address-plans-pricing.php",
+          "checked": "2026-12-04"
+        },
+        {
+          "text": "In-person pickup during business hours; some locations charge a small fee. Shipping can be on request, weekly, bi-weekly or monthly.",
+          "source": "https://ipostal1.com/faq",
+          "checked": "2026-12-04"
         }
       ],
       "check_before_signup": [
-        "Look up scan, forwarding and storage fees for your specific location before paying; the generic pages do not list them.",
+        "Look up your specific location's tier (Standard, Select, Premium or Prestige) and whether it offers check deposit, international shipping and free pickup before paying.",
         "If you need the address for a bank, ask the bank first. A Reddit user in r/expats reported an iPostal1 address being declined by one bank (anecdote, see our bank guide)."
       ]
     },

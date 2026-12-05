@@ -8,7 +8,7 @@ Status: blank = not started; "Done YYYY-MM-DD → path" = published.
 | # | Pri | Type | Page idea | What must be verified first | Status |
 |---|-----|------|-----------|-----------------------------|--------|
 | 1 | P1 | COMPARE | Traveling Mailbox vs Earth Class Mail (Virtual Mail) | Both already in data; add a side-by-side from providers.json | Done 2026-12-03 → /compare/traveling-mailbox-vs-earth-class-mail/ |
-| 2 | P1 | COMPARE | Traveling Mailbox vs iPostal1 | iPostal1 forwarding fee currently Unknown — find official fee page | |
+| 2 | P1 | COMPARE | Traveling Mailbox vs iPostal1 | iPostal1 forwarding fee currently Unknown — find official fee page (found 2026-12-04: services-pricing.php lists real-time shipping quotes, no separate handling fee; markup Unknown) | Done 2026-12-04 → /compare/traveling-mailbox-vs-ipostal1/ |
 | 3 | P1 | COMPARE | Anytime Mailbox vs iPostal1 | Per-location price variance, sample 3 locations each | |
 | 4 | P1 | GUIDE | What is a CMRA? USPS Form 1583 explained step by step | USPS DMM 508 §1.8, Form 1583 PDF, notary vs. online-ID options per provider | |
 | 5 | P1 | GUIDE | Best virtual mailbox for small business LLC (registered agent vs mailbox) | Secretary of State rules on registered agent address; provider claims | |

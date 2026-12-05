@@ -5,7 +5,7 @@
   "description": "Compare virtual mailbox services for people living abroad: international forwarding fees, check deposit, Form 1583 identity steps and what we could not verify.",
   "lede": "Living abroad changes what matters: how you complete the USPS identity form from overseas, what it costs to forward mail or deposit a check, and whether the provider publishes its fees. This is what we verified.",
   "published": "2026-12-02",
-  "updated": "2026-12-02",
+  "updated": "2026-12-04",
   "faq": [
     {"q": "Can I complete the USPS Form 1583 from abroad?", "a": "USPS rules say the applicant signs or confirms the signature in the physical or virtual (real-time audio and video) presence of the mailbox provider's staff, or acknowledges it in the physical or virtual presence of a U.S.-commissioned notary public. Individual providers add their own steps (for example, some require notarization), so check the provider."},
     {"q": "Can a virtual mailbox deposit checks for me?", "a": "Several providers offer check deposit with different mechanics and fees: for example Traveling Mailbox mails the endorsed check to your bank for $4.95 plus postage, and Earth Class Mail (Virtual Mail) charges $10 per check or $39/month with 5 checks included. See the comparison table."}
